@@ -16,7 +16,7 @@ interface Env {
   toObject: () => { [index: string]: string };
 }
 
-export interface NetlifyGlobal {
+interface NetlifyGlobal {
   context: Context | null;
   env: Env;
 }
